@@ -1,0 +1,280 @@
+.cata{
+    color: rgb(22, 139, 207);
+    margin-top: 10px;
+    margin-left: 25px;
+    padding-bottom: 5px;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.photo, .video, .about, .contact{
+    margin-left: 25px;
+    margin-top: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(12, 13, 14);
+    margin-right: 15px;
+    cursor: pointer;
+    margin-bottom: 50px;
+    padding-top: 10px;
+}
+.photo{
+    border-bottom: 3px solid rgb(99, 102, 240);
+}
+.photo:hover{
+    border-bottom: 3px solid rgb(99, 102, 240);
+    color: rgb(26, 187, 228);
+}
+.video:hover{
+    border-bottom: 3px solid rgb(212, 57, 70);
+    color: rgb(250, 98, 98);
+}
+.about:hover{
+    border-bottom: 3px solid rgb(67, 204, 90);
+    color: rgb(97, 211, 125);
+}
+.contact:hover{
+    border-bottom: 3px solid rgb(247, 18, 235);
+    color: rgb(236, 137, 228);
+}
+.list{
+    float: right;
+}
+.firstimage{
+    background-image: url(hero.jpg);
+    height: 200px;
+    width: 1270px;
+    padding-top: 30px;
+    margin-top: 30px;
+    margin-right: auto;
+    margin-left: auto;
+    background-position: center;
+}
+.search{
+    height: 50px;
+    width: 350px;
+    margin: 100px;
+    margin-left: 430px;
+    border-radius: 5px;
+    border: 2px solid rgb(200, 200, 200);
+    padding-left: 10px;
+    size: 100px;
+    font-size: 20px;
+    border: 2px solid rgb(150, 150, 150);
+}
+.search::placeholder{
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(30, 180, 218);
+}
+.latest{
+    margin-top: 20px;
+    margin-top: 10PX;
+    color: rgba(45, 110, 94, 0.779);
+    margin-left: 25px;
+    font-size: 30px;
+    display: inline-block;
+    padding-bottom: 25px;
+}
+#page1{
+    margin-top: 20px;
+    color: rgb(24, 134, 57);
+    font-size: 18px;
+    padding-bottom: 25px;
+    margin-left: 30px;
+    float: right;
+}
+.photo{
+    height: 200px;
+    width: 285px;
+    margin: 10px;
+    border-radius: 5px;
+}
+.name-1{
+    height: 20px;
+    width: 285px;
+    margin: 3px;
+    font-family: 'Courier New', Courier, monospace;
+    color: gray;
+    margin-left: 15px;
+    float: left;
+}
+.name-2{
+    height: 20px;
+    width: 285px;
+    margin: 3px;
+    margin-left: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(22, 21, 21);
+    float: right;
+}
+.pages{
+    margin: 150px;
+    margin-left: 10px;
+}
+.pre{
+    background-color: rgba(42, 245, 194, 0.904);
+    color: white;
+    height: 60px;
+    width: 140px;
+    border-radius: 5px;
+    border: none;
+    margin-right: 370px;
+}
+.number{
+    background-color: rgba(8, 175, 133, 0.986);
+    color: white;
+    height: 60px;
+    width: 60px;
+    border: none;
+}
+.gray{
+    background-color: rgb(200, 200, 200);
+    color: white;
+    height: 60px;
+    width: 60px;
+    margin-left: 8px;
+    border: none;
+}
+.gray:hover{
+    background-color: rgba(8, 175, 133, 0.986);
+    cursor: pointer;
+}
+.pre:hover{
+    cursor: not-allowed;
+}
+.next{
+    background-color: rgba(8, 175, 133, 0.986);
+    color: white;
+    height: 60px;
+    width: 140px;
+    border-radius: 5px;
+    border: none;
+    margin-left: 150px;
+    cursor: pointer;
+}
+.next:hover{
+    background-color: rgba(5, 99, 68, 0.904);
+}
+.footer{
+    height: 330px;
+    width: 1300px;
+    background-color: rgba(224, 224, 224, 0.849);
+    margin-top: 50px;
+    padding-left: auto;
+    padding-right: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0px;
+}
+.para{
+    height: 280px;
+    width: 440px;
+    margin-left: 150px;
+    padding-top: 50px;
+    display: inline-block;
+}
+.catalog{
+    color: rgba(4, 141, 107, 0.959);
+    font-size: 25px;
+    display: inline-block;
+    margin-top: 20px;
+}
+.para1{
+    color: gray;
+    margin-top: 15px;
+    margin-right: 0px;
+    font-style: italic, serif, monospace;
+    margin-bottom: 30px;
+}
+.para2{
+    color: gray;
+    margin-top: 50px;
+}
+.links{
+    display: inline-block;
+    margin-right: 15px;
+    height: 330px;
+    width: 150px;
+    margin-left: 40px;
+    vertical-align: top;
+}
+.link1{
+    margin-top: 70px;
+    color: rgba(4, 141, 107, 0.959);
+    font-size: 25px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+.link2{
+    color: gray;
+    margin-top: 5px;
+    display: inline-block;
+}
+.link2:hover{
+    color: rgba(4, 141, 107, 0.959);
+    cursor: pointer;
+}
+.icons{
+    height: 250px;
+    width: auto;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 170px;
+    padding-top: 70px;
+}
+.fa-facebook{
+    height: 40px;
+    width: 40x;
+    background-color: white;
+    font-size: 30px;
+    margin-left: 20px;
+    justify-content: center;
+    border-radius: 5px;
+}
+.fa-twitter{
+    height: 40px;
+    width: 40x;
+    background-color: white;
+    font-size: 30px;
+    margin-left: 20px;
+    justify-content: center;
+    border-radius: 5px;
+}
+.fa-pinterest{
+    height: 40px;
+    width: 40x;
+    background-color: white;
+    font-size: 30px;
+    margin-left: 20px;
+    justify-content: center;
+    border-radius: 5px;
+}
+.fa-instagram{
+    height: 40px;
+    width: 40x;
+    background-color: white;
+    font-size: 30px;
+    margin-left: 20px;
+    justify-content: center;
+    border-radius: 5px;
+}
+.fa-facebook:hover, .fa-twitter:hover, .fa-pinterest:hover, .fa-instagram:hover{
+    background-color: rgb(4, 141, 107);
+    color: white;
+    cursor: pointer;
+}
+.end{
+    color: gray;
+    margin-top: 20px;
+    display: block;
+    font-size: 15px;
+    padding-left:160px ;
+}
+.end:hover{
+    color:rgb(4, 141, 107);
+}
+.ends{
+    color: gray;
+    margin-top: 70px;
+    display: block;
+    font-size: 15px;
+    padding-left:160px 
+}
